@@ -15,6 +15,12 @@
       "Edit(/.claude/hooks/**)",
       "Edit(/.claude/settings*.json)",
       "Edit(/scripts/check.sh)"
+    ],
+    "ask": [
+      "Bash(vercel --prod*)",
+      "Bash(npx vercel --prod*)",
+      "Bash(vercel deploy --prod*)",
+      "Bash(npx vercel deploy --prod*)"
     ]
   },
   "hooks": {
